@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T08:43:25.653Z",
+ "updated": "2026-12-09T11:35:56.440Z",
  "rankingYear": 2027,
  "allocationSeason": "2028/29",
  "seasons": [
@@ -33,9 +33,9 @@
     "2023/24": 17.375,
     "2024/25": 29.464,
     "2025/26": 28.68,
-    "2026/27": 10.5
+    "2026/27": 10.722
    },
-   "total": 109.019,
+   "total": 109.241,
    "clubs": 9,
    "clubsAlive": 9,
    "detail": [
@@ -64,7 +64,7 @@
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/9/9.png",
      "comp": "UCL",
      "pts": 13,
-     "played": 5,
+     "played": 6,
      "alive": true,
      "matchPts": 7,
      "bonus": 6
@@ -73,20 +73,20 @@
      "name": "Aston Villa",
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/15/15.png",
      "comp": "UCL",
-     "pts": 12,
-     "played": 5,
+     "pts": 13,
+     "played": 6,
      "alive": true,
-     "matchPts": 6,
+     "matchPts": 7,
      "bonus": 6
     },
     {
      "name": "Manchester United",
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/14/14.png",
      "comp": "UCL",
-     "pts": 11,
-     "played": 5,
+     "pts": 12,
+     "played": 6,
      "alive": true,
-     "matchPts": 5,
+     "matchPts": 6,
      "bonus": 6
     },
     {
@@ -148,9 +148,9 @@
     "2023/24": 21,
     "2024/25": 21.875,
     "2025/26": 19,
-    "2026/27": 9.214
+    "2026/27": 9.642
    },
-   "total": 93.446,
+   "total": 93.874,
    "clubs": 7,
    "clubsAlive": 7,
    "detail": [
@@ -175,23 +175,23 @@
      "bonus": 6
     },
     {
-     "name": "Roma",
-     "logo": "https://cdn.sportmonks.com/images/soccer/teams/5/37.png",
-     "comp": "UCL",
-     "pts": 10,
-     "played": 5,
-     "alive": true,
-     "matchPts": 4,
-     "bonus": 6
-    },
-    {
      "name": "Napoli",
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/597.png",
      "comp": "UCL",
-     "pts": 9,
-     "played": 5,
+     "pts": 11,
+     "played": 6,
      "alive": true,
-     "matchPts": 3,
+     "matchPts": 5,
+     "bonus": 6
+    },
+    {
+     "name": "Roma",
+     "logo": "https://cdn.sportmonks.com/images/soccer/teams/5/37.png",
+     "comp": "UCL",
+     "pts": 11,
+     "played": 6,
+     "alive": true,
+     "matchPts": 5,
      "bonus": 6
     },
     {
@@ -243,12 +243,22 @@
     "2023/24": 16.062,
     "2024/25": 23.892,
     "2025/26": 22.093,
-    "2026/27": 9.125
+    "2026/27": 9.625
    },
-   "total": 87.743,
+   "total": 88.243,
    "clubs": 8,
    "clubsAlive": 8,
    "detail": [
+    {
+     "name": "FC Barcelona",
+     "logo": "https://cdn.sportmonks.com/images/soccer/teams/19/83.png",
+     "comp": "UCL",
+     "pts": 16,
+     "played": 6,
+     "alive": true,
+     "matchPts": 10,
+     "bonus": 6
+    },
     {
      "name": "Real Madrid",
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/12/3468.png",
@@ -270,13 +280,13 @@
      "bonus": 6
     },
     {
-     "name": "FC Barcelona",
-     "logo": "https://cdn.sportmonks.com/images/soccer/teams/19/83.png",
+     "name": "Villarreal",
+     "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/3477.png",
      "comp": "UCL",
-     "pts": 14,
-     "played": 5,
+     "pts": 12,
+     "played": 6,
      "alive": true,
-     "matchPts": 8,
+     "matchPts": 6,
      "bonus": 6
     },
     {
@@ -287,16 +297,6 @@
      "played": 5,
      "alive": true,
      "matchPts": 5,
-     "bonus": 6
-    },
-    {
-     "name": "Villarreal",
-     "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/3477.png",
-     "comp": "UCL",
-     "pts": 10,
-     "played": 5,
-     "alive": true,
-     "matchPts": 4,
      "bonus": 6
     },
     {
@@ -348,9 +348,9 @@
     "2023/24": 19.357,
     "2024/25": 18.421,
     "2025/26": 21.785,
-    "2026/27": 9.571
+    "2026/27": 9.714
    },
-   "total": 86.259,
+   "total": 86.402,
    "clubs": 7,
    "clubsAlive": 7,
    "detail": [
@@ -369,9 +369,19 @@
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/23/503.png",
      "comp": "UCL",
      "pts": 12,
-     "played": 5,
+     "played": 6,
      "alive": true,
      "matchPts": 6,
+     "bonus": 6
+    },
+    {
+     "name": "RB Leipzig",
+     "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/277.png",
+     "comp": "UCL",
+     "pts": 11,
+     "played": 6,
+     "alive": true,
+     "matchPts": 5,
      "bonus": 6
     },
     {
@@ -382,16 +392,6 @@
      "played": 5,
      "alive": true,
      "matchPts": 5,
-     "bonus": 6
-    },
-    {
-     "name": "RB Leipzig",
-     "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/277.png",
-     "comp": "UCL",
-     "pts": 10,
-     "played": 5,
-     "alive": true,
-     "matchPts": 4,
      "bonus": 6
     },
     {
@@ -443,9 +443,9 @@
     "2023/24": 16.25,
     "2024/25": 17.928,
     "2025/26": 18.321,
-    "2026/27": 8.357
+    "2026/27": 8.5
    },
-   "total": 73.439,
+   "total": 73.582,
    "clubs": 7,
    "clubsAlive": 7,
    "detail": [
@@ -453,10 +453,10 @@
      "name": "Paris Saint Germain",
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/15/591.png",
      "comp": "UCL",
-     "pts": 15,
-     "played": 5,
+     "pts": 16,
+     "played": 6,
      "alive": true,
-     "matchPts": 9,
+     "matchPts": 10,
      "bonus": 6
     },
     {
@@ -538,9 +538,9 @@
     "2023/24": 11,
     "2024/25": 16.25,
     "2025/26": 20.5,
-    "2026/27": 9.9
+    "2026/27": 10.1
    },
-   "total": 70.15,
+   "total": 70.35,
    "clubs": 5,
    "clubsAlive": 5,
    "detail": [
@@ -548,10 +548,10 @@
      "name": "Sporting CP",
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/58.png",
      "comp": "UCL",
-     "pts": 13,
-     "played": 5,
+     "pts": 14,
+     "played": 6,
      "alive": true,
-     "matchPts": 7,
+     "matchPts": 8,
      "bonus": 6
     },
     {
@@ -624,7 +624,7 @@
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/20/340.png",
      "comp": "UCL",
      "pts": 12,
-     "played": 5,
+     "played": 6,
      "alive": true,
      "matchPts": 6,
      "bonus": 6
@@ -739,7 +739,7 @@
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/9/73.png",
      "comp": "UCL",
      "pts": 8,
-     "played": 5,
+     "played": 6,
      "alive": true,
      "matchPts": 2,
      "bonus": 6
@@ -773,9 +773,9 @@
     "2023/24": 12,
     "2024/25": 10.3,
     "2025/26": 11.075,
-    "2026/27": 9.5
+    "2026/27": 9.7
    },
-   "total": 54.675,
+   "total": 54.875,
    "clubs": 5,
    "clubsAlive": 4,
    "detail": [
@@ -790,6 +790,16 @@
      "bonus": 6
     },
     {
+     "name": "Galatasaray",
+     "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/34.png",
+     "comp": "UCL",
+     "pts": 13,
+     "played": 6,
+     "alive": true,
+     "matchPts": 7,
+     "bonus": 6
+    },
+    {
      "name": "Beşiktaş",
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/10/554.png",
      "comp": "UEL",
@@ -798,16 +808,6 @@
      "alive": true,
      "matchPts": 12,
      "bonus": 0
-    },
-    {
-     "name": "Galatasaray",
-     "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/34.png",
-     "comp": "UCL",
-     "pts": 12,
-     "played": 5,
-     "alive": true,
-     "matchPts": 6,
-     "bonus": 6
     },
     {
      "name": "Trabzonspor",
@@ -848,9 +848,9 @@
     "2023/24": 11.4,
     "2024/25": 12.687,
     "2025/26": 14.2,
-    "2026/27": 7.2
+    "2026/27": 7.4
    },
-   "total": 47.612,
+   "total": 47.812,
    "clubs": 5,
    "clubsAlive": 4,
    "detail": [
@@ -868,10 +868,10 @@
      "name": "AEK Athens",
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/13/781.png",
      "comp": "UCL",
-     "pts": 9.5,
-     "played": 7,
+     "pts": 10.5,
+     "played": 8,
      "alive": true,
-     "matchPts": 3.5,
+     "matchPts": 4.5,
      "bonus": 6
     },
     {
@@ -923,12 +923,22 @@
     "2023/24": 13.5,
     "2024/25": 10.55,
     "2025/26": 11.025,
-    "2026/27": 5.3
+    "2026/27": 5.7
    },
-   "total": 47.125,
+   "total": 47.525,
    "clubs": 5,
    "clubsAlive": 4,
    "detail": [
+    {
+     "name": "Slavia Praha",
+     "logo": "https://cdn.sportmonks.com/images/soccer/teams/24/216.png",
+     "comp": "UCL",
+     "pts": 9,
+     "played": 6,
+     "alive": true,
+     "matchPts": 3,
+     "bonus": 6
+    },
     {
      "name": "Jablonec",
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/27/3643.png",
@@ -938,16 +948,6 @@
      "alive": true,
      "matchPts": 8,
      "bonus": 0
-    },
-    {
-     "name": "Slavia Praha",
-     "logo": "https://cdn.sportmonks.com/images/soccer/teams/24/216.png",
-     "comp": "UCL",
-     "pts": 7,
-     "played": 5,
-     "alive": true,
-     "matchPts": 1,
-     "bonus": 6
     },
     {
      "name": "Viktoria Plzeň",
@@ -1138,9 +1138,9 @@
     "2023/24": 8,
     "2024/25": 11.812,
     "2025/26": 8.05,
-    "2026/27": 8
+    "2026/27": 8.4
    },
-   "total": 41.612,
+   "total": 42.012,
    "clubs": 5,
    "clubsAlive": 4,
    "detail": [
@@ -1158,10 +1158,10 @@
      "name": "Viking",
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/1/321.png",
      "comp": "UCL",
-     "pts": 10.5,
-     "played": 7,
+     "pts": 12.5,
+     "played": 8,
      "alive": true,
-     "matchPts": 4.5,
+     "matchPts": 6.5,
      "bonus": 6
     },
     {
@@ -1829,7 +1829,7 @@
      "logo": "https://cdn.sportmonks.com/images/soccer/teams/25/138649.png",
      "comp": "UCL",
      "pts": 14,
-     "played": 13,
+     "played": 14,
      "alive": true,
      "matchPts": 8,
      "bonus": 6
